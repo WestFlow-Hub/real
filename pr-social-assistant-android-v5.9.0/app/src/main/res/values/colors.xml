@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pr_accent">#059669</color>
+    <color name="pr_bg">#0F172A</color>
+    <color name="pr_surface">#1E293B</color>
+    <color name="pr_border">#334155</color>
+    <color name="pr_text">#F8FAFC</color>
+    <color name="pr_muted">#94A3B8</color>
+    <color name="pr_amber">#F59E0B</color>
+</resources>
